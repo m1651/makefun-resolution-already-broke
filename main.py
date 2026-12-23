@@ -3,9 +3,9 @@
 from pathlib import Path
 
 LINE = (
-    "My New Year's resolution was no takeout in January; on the 2nd, "
-    "the delivery driver greeted me by name, asked about my cat, "
-    "and handed me my usual."
+    "My New Year's resolution: no takeout in January. On the 2nd, "
+    "the driver greeted me by name, asked about my cat, "
+    "and handed me my usual, no receipt needed."
 )
 OUTPUT_PATH = Path("/output/entry.txt")
 
