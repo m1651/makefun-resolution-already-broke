@@ -5,7 +5,7 @@
 [![Reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/m1651/makefun-resolution-already-broke/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 
 An entry for the make.fun competition "The Resolution I Already Broke:
-One Funny Line". The program writes a single funny line (147 characters)
+One Funny Line". The program writes a single funny line (154 characters)
 naming a New Year's resolution that was already broken, and how, to
 `/output/entry.txt` in UTF-8.
 
